@@ -1,4 +1,6 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:12305f&height=170&text=OYBEK&fontSize=56&fontColor=e6edf3&fontAlignY=42&desc=Algoritmik%20savdo%20dasturchisi%20%20%7C%20%20MQL5%20%20%7C%20%20Blokcheyn&descSize=17&descAlignY=70&descColor=8fb8ff" />
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Oybek: algoritmik savdo dasturchisi" />
+</p>
 
 <p align="center">
   <a href="https://t.me/oddioybek"><img src="https://img.shields.io/badge/Telegram-oddioybek-0d1117?style=for-the-badge&logo=telegram&logoColor=26A5E4&labelColor=0d1117" /></a>
@@ -6,7 +8,7 @@
   <a href="tel:+998200050594"><img src="https://img.shields.io/badge/Tel-%2B998%2020%20005%2005%2094-0d1117?style=for-the-badge&logo=whatsapp&logoColor=25D366&labelColor=0d1117" /></a>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ## Profil
 
@@ -14,7 +16,24 @@ MetaTrader 5 platformasi uchun **avtomatlashtirilgan savdo tizimlari** (Expert A
 
 Parallel ravishda **blokcheyn texnologiyalari** yo'nalishida tahsil olaman: kriptografik xesh funksiyalar, konsensus va mayning, Solidity smart-kontraktlari.
 
----
+<img src="assets/divider.svg" width="100%" />
+
+## Savdo tizimlari
+
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/MT5-robotlari-ex5"><img src="assets/robots.svg" width="100%" alt="4 ta savdo roboti qanday ishlashi" /></a>
+</p>
+
+| Tizim | Kirish mantig'i | Chiqish | Prop SL/TP |
+|:--|:--|:--|:--:|
+| **BB %B Robot** | Bollinger %b ning 0 / 1 chegarasini kesishi | Teskari signal, himoya SL | ✔ |
+| **RPB Robot** | Narxning ichki SD bandga qaytishi, qaytish ehtimoli filtri | Teskari signal, himoya SL | ✔ |
+| **Über Para Makinesi** | Katta taymfreym shamining yangi min / max darajasi | Teskari signal | ✔ |
+| **Matematik 2.6** | Swing diapazonining 1/2.6 masofasida limit orderlar | Qat'iy SL / TP | — |
+
+**→ [MT5-robotlari-ex5](https://github.com/oddioybek7-beep/MT5-robotlari-ex5)**: `.ex5` fayllar, animatsiyali tushuntirish, Word qo'llanma va PDF taqdimot.
+
+<img src="assets/divider.svg" width="100%" />
 
 ## Ixtisoslik
 
@@ -25,13 +44,9 @@ Parallel ravishda **blokcheyn texnologiyalari** yo'nalishida tahsil olaman: krip
 | **Texnik tahlil** | Bollinger Bands / %b, standart og'ish bandlari, swing strukturasi, ko'p taymfreymli tahlil |
 | **Blokcheyn** | SHA-256, Proof-of-Work simulyatsiyasi, Solidity smart-kontraktlar, RWA tokenizatsiya |
 
----
-
-## Texnologiyalar
-
 <p>
   <img src="https://img.shields.io/badge/MQL5-0d1117?style=flat-square&logo=metatrader&logoColor=4f8cff" />
-  <img src="https://img.shields.io/badge/MetaTrader_5-0d1117?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/MetaTrader_5-0d1117?style=flat-square" />
   <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB" />
   <img src="https://img.shields.io/badge/Solidity-0d1117?style=flat-square&logo=solidity&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E" />
@@ -40,25 +55,14 @@ Parallel ravishda **blokcheyn texnologiyalari** yo'nalishida tahsil olaman: krip
   <img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032" />
 </p>
 
----
+<img src="assets/divider.svg" width="100%" />
 
-## Loyihalar
+## Blokcheyn
 
-### [MT5-robotlari-ex5](https://github.com/oddioybek7-beep/MT5-robotlari-ex5)
-MetaTrader 5 uchun to'rtta mustaqil savdo tizimi. Har biri animatsiyali tushuntirish, Word qo'llanma va PDF taqdimot bilan.
-
-| Tizim | Kirish mantig'i | Chiqish |
-|:--|:--|:--|
-| BB %B Robot | Bollinger %b ning 0 / 1 chegarasini kesishi | Teskari signal, himoya SL |
-| RPB Robot | Narxning ichki SD bandga qaytishi, qaytish ehtimoli filtri | Teskari signal, himoya SL |
-| Über Para Makinesi | Katta taymfreym shamining yangi min / max darajasi | Teskari signal |
-| Matematik 2.6 | Swing diapazonining 1/2.6 masofasida limit orderlar | Qat'iy SL / TP |
-
-### [BTAmaliyMshgulotlar](https://github.com/oddioybek7-beep/BTAmaliyMshgulotlar)
-Blokcheyn texnologiyalari bo'yicha 24 ta amaliy ish: SHA-256 tahlili, mayning simulyatsiyasi, Solidity smart-kontraktlar, real aktivlarni tokenizatsiya qilish (RWA).
+**[BTAmaliyMshgulotlar](https://github.com/oddioybek7-beep/BTAmaliyMshgulotlar)**: blokcheyn texnologiyalari bo'yicha 24 ta amaliy mashg'ulot. SHA-256 tahlili, mayning simulyatsiyasi, Solidity smart-kontraktlar, real aktivlarni tokenizatsiya qilish (RWA).
 `Python` `Solidity` `JavaScript`
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ## Ish tamoyillari
 
@@ -67,6 +71,6 @@ Blokcheyn texnologiyalari bo'yicha 24 ta amaliy ish: SHA-256 tahlili, mayning si
 3. **Sinov.** Har bir o'zgarish real hisobdan oldin demo va Strategy Tester'da tekshiriladi.
 4. **Hujjat.** Har bir tizim qanday ishlashi ochiq va tushunarli yoziladi.
 
----
+<img src="assets/divider.svg" width="100%" />
 
 <p align="center"><sub>O'zbekiston &nbsp;·&nbsp; <a href="https://t.me/oddioybek">t.me/oddioybek</a></sub></p>
