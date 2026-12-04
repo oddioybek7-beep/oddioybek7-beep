@@ -90,13 +90,10 @@ Blokcheyn texnologiyalari bo'yicha 24 ta amaliy mashg'ulot:
 
 ---
 
-<div align="center">
+### 🎯 Hozir ustida ishlayapman
 
-### 📊 GitHub statistika
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=oddioybek7-beep&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0c0f15&title_color=409cff&icon_color=409cff&locale=uz" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oddioybek7-beep&layout=compact&theme=tokyonight&hide_border=true&bg_color=0c0f15&title_color=409cff" />
-
-</div>
+- 🔭 MT5 robotlarini prop hisoblar uchun takomillashtirish
+- 🌱 Solidity va smart-kontrakt xavfsizligini o'rganish
+- ⚡ Savdo strategiyalarini Strategy Tester'da sinash
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:409cff,50:1f6fd1,100:0c0f15&height=110&section=footer" />
