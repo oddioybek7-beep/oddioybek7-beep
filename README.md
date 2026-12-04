@@ -35,4 +35,10 @@
 
 ### 📫 Bog'lanish
 
-<!-- TELEGRAM -->
+[![Telegram](https://img.shields.io/badge/Telegram-@oddioybek-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/oddioybek)
+[![Email](https://img.shields.io/badge/Email-oddioybek7@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oddioybek7@gmail.com)
+[![Telefon](https://img.shields.io/badge/Telefon-+998_20_005_05_94-25D366?style=for-the-badge&logo=phone&logoColor=white)](tel:+998200050594)
+
+- 💬 Telegram: [@oddioybek](https://t.me/oddioybek)
+- 📧 Email: [oddioybek7@gmail.com](mailto:oddioybek7@gmail.com)
+- 📞 Telefon: [+998 20 005 05 94](tel:+998200050594)
