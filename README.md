@@ -8,6 +8,15 @@
   <a href="tel:+998200050594"><img src="https://img.shields.io/badge/Tel-%2B998%2020%20005%2005%2094-0d1117?style=for-the-badge&logo=whatsapp&logoColor=25D366&labelColor=0d1117" /></a>
 </p>
 
+<p align="center">
+  <a href="#savdo-tizimlari"><b>🤖 Robotlar</b></a> &nbsp;·&nbsp;
+  <a href="#talimiy-saytlar"><b>🌐 Saytlar</b></a> &nbsp;·&nbsp;
+  <a href="#blokcheyn"><b>⛓️ Blokcheyn</b></a> &nbsp;·&nbsp;
+  <a href="#ilovalar"><b>🎯 ApexQuiz</b></a> &nbsp;·&nbsp;
+  <a href="#oyinlar"><b>🕯️ Labirint</b></a>
+  <br/><sub>4 ta savdo roboti · 34 sahifalik qo'llanma · 24 ta amaliy mashg'ulot · 6 800+ savol · 500 ta xarita</sub>
+</p>
+
 <img src="assets/divider.svg" width="100%" />
 
 ## Profil
