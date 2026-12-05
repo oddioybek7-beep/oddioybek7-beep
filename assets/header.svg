@@ -21,10 +21,10 @@
   @keyframes sh{0%{transform:translateX(-380px)}55%,100%{transform:translateX(560px)}}
   .scan{animation:scan 4s linear infinite}
   @keyframes scan{0%{transform:translateX(560px)}100%{transform:translateX(1180px)}}
-  .tick{animation:tk 26s linear infinite}
-  @keyframes tk{0%{transform:translateX(0)}100%{transform:translateX(-1400px)}}
-  .sub{opacity:0;animation:sub 9s infinite}
-  @keyframes sub{0%{opacity:0;transform:translateY(10px)}4%,30%{opacity:1;transform:translateY(0)}35%,100%{opacity:0;transform:translateY(-8px)}}
+  .tick{animation:tk 46s linear infinite}
+  @keyframes tk{0%{transform:translateX(0)}100%{transform:translateX(-2580px)}}
+  .sub{opacity:0;animation:sub 12s infinite}
+  @keyframes sub{0%{opacity:0;transform:translateY(10px)}3%,22%{opacity:1;transform:translateY(0)}26%,100%{opacity:0;transform:translateY(-8px)}}
   .blink{animation:bl 1s steps(1) infinite}
   @keyframes bl{50%{opacity:0}}
   .live{animation:lv 1.2s ease-in-out infinite alternate}
@@ -53,7 +53,7 @@
   <text x="58" y="172" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="10" fill="#e6edf3">OYBEK</text>
   <g clip-path="url(#name)"><rect class="shine" x="0" y="60" width="200" height="130" fill="url(#shine)"/></g>
   <text class="blink" x="40" y="214" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="22" fill="#409cff">&#9656;</text>
-  <text class="sub" style="animation-delay:0s" x="62" y="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#a9c7f5">MQL5 · MetaTrader 5 savdo tizimlari</text><text class="sub" style="animation-delay:3s" x="62" y="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#a9c7f5">XAUUSD · Bollinger · Swing · HTF tahlil</text><text class="sub" style="animation-delay:6s" x="62" y="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#a9c7f5">Blokcheyn · Solidity · Python</text>
+  <text class="sub" style="animation-delay:0s" x="62" y="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#a9c7f5">MQL5 · MetaTrader 5 savdo tizimlari</text><text class="sub" style="animation-delay:3s" x="62" y="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#a9c7f5">XAUUSD · Bollinger · Swing · HTF tahlil</text><text class="sub" style="animation-delay:6s" x="62" y="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#a9c7f5">Blokcheyn · Solidity · Python</text><text class="sub" style="animation-delay:9s" x="62" y="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#a9c7f5">Veb · Moliyaviy bozorlar · Strategiyalar · ApexQuiz</text>
   <g font-family="Consolas,'SF Mono',Menlo,monospace" font-size="12" fill="#7d8590" letter-spacing="1">
     <text x="62" y="250">RISK</text><rect x="110" y="241" width="120" height="8" rx="4" fill="#1b2a44"/><rect class="bar" x="110" y="241" width="120" height="8" rx="4" fill="#409cff"/>
     <text x="250" y="250">SIGNAL</text><rect x="316" y="241" width="120" height="8" rx="4" fill="#1b2a44"/><rect class="bar" style="animation-delay:-1.4s" x="316" y="241" width="120" height="8" rx="4" fill="#22c57d"/>
@@ -61,8 +61,8 @@
   <rect x="0" y="290" width="1200" height="40" fill="#070a10" opacity=".85"/>
   <line x1="0" y1="290" x2="1200" y2="290" stroke="#409cff" stroke-opacity=".45"/>
   <g class="tick" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="14" fill="#9fb3cf" letter-spacing="1">
-    <text x="20" y="315" textLength="1380" lengthAdjust="spacing">XAUUSD  3647.72  ▲ +0.42%      BB %B ROBOT  ·  %b &lt; 0  →  BUY      RPB ROBOT  ·  ichki bandga qaytish      ÜBER PARA MAKINESI  ·  HTF max →  KING SHORT      MATEMATIK 2.6  ·  BUY LIMIT = min − diapazon / 2.6      </text>
-    <text x="1420" y="315" textLength="1380" lengthAdjust="spacing">XAUUSD  3647.72  ▲ +0.42%      BB %B ROBOT  ·  %b &lt; 0  →  BUY      RPB ROBOT  ·  ichki bandga qaytish      ÜBER PARA MAKINESI  ·  HTF max →  KING SHORT      MATEMATIK 2.6  ·  BUY LIMIT = min − diapazon / 2.6      </text>
+    <text x="20" y="315" textLength="2560" lengthAdjust="spacing">XAUUSD  3647.72  ▲ +0.42%      BB %B ROBOT  ·  %b &lt; 0  →  BUY      RPB ROBOT  ·  ichki bandga qaytish      ÜBER PARA MAKINESI  ·  HTF max →  KING SHORT      MATEMATIK 2.6  ·  BUY LIMIT = min − diapazon / 2.6      MOLIYAVIY BOZORLAR  ·  forex · aksiyalar · oltin · kripto      STRATEGIYALAR  ·  sweep → OB → FVG      BLOKCHEYN  ·  SHA-256 · PoW · Solidity      APEXQUIZ  ·  6 800+ savol      </text>
+    <text x="2600" y="315" textLength="2560" lengthAdjust="spacing">XAUUSD  3647.72  ▲ +0.42%      BB %B ROBOT  ·  %b &lt; 0  →  BUY      RPB ROBOT  ·  ichki bandga qaytish      ÜBER PARA MAKINESI  ·  HTF max →  KING SHORT      MATEMATIK 2.6  ·  BUY LIMIT = min − diapazon / 2.6      MOLIYAVIY BOZORLAR  ·  forex · aksiyalar · oltin · kripto      STRATEGIYALAR  ·  sweep → OB → FVG      BLOKCHEYN  ·  SHA-256 · PoW · Solidity      APEXQUIZ  ·  6 800+ savol      </text>
   </g>
 </g>
 <rect x=".5" y=".5" width="1199" height="329" rx="18" fill="none" stroke="#24324d"/>

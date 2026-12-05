@@ -18,7 +18,19 @@ Parallel ravishda **blokcheyn texnologiyalari** yo'nalishida tahsil olaman: krip
 
 <img src="assets/divider.svg" width="100%" />
 
+## Hozir
+
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep?tab=repositories"><img src="assets/terminal.svg" width="100%" alt="Loyihalar va deploy holati" /></a>
+</p>
+
+<img src="assets/divider.svg" width="100%" />
+
 ## Savdo tizimlari
+
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/MT5-robotlari-ex5"><img src="assets/proj-mt5.svg" width="100%" alt="MT5 savdo robotlari" /></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/oddioybek7-beep/MT5-robotlari-ex5"><img src="assets/robots.svg" width="100%" alt="4 ta savdo roboti qanday ishlashi" /></a>
@@ -38,6 +50,14 @@ Parallel ravishda **blokcheyn texnologiyalari** yo'nalishida tahsil olaman: krip
 ## Ta'limiy saytlar
 
 O'zbek tilidagi bepul, interaktiv qo'llanmalar: toza HTML, CSS va JavaScript, GitHub Pages'da.
+
+<p align="center">
+  <a href="https://oddioybek7-beep.github.io/moliyaviy-bozorlar/"><img src="assets/proj-bozorlar.svg" width="100%" alt="Moliyaviy bozorlar sayti" /></a>
+</p>
+
+<p align="center">
+  <a href="https://oddioybek7-beep.github.io/strategiyalar/"><img src="assets/proj-strategiya.svg" width="100%" alt="Treyding strategiyalari sayti" /></a>
+</p>
 
 | Loyiha | Tarkibi | Sayt |
 |:--|:--|:--:|
@@ -70,8 +90,23 @@ O'zbek tilidagi bepul, interaktiv qo'llanmalar: toza HTML, CSS va JavaScript, Gi
 
 ## Blokcheyn
 
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/BTAmaliyMshgulotlar"><img src="assets/proj-blokcheyn.svg" width="100%" alt="Blokcheyn amaliy mashg'ulotlari" /></a>
+</p>
+
 **[BTAmaliyMshgulotlar](https://github.com/oddioybek7-beep/BTAmaliyMshgulotlar)**: blokcheyn texnologiyalari bo'yicha 24 ta amaliy mashg'ulot. SHA-256 tahlili, mayning simulyatsiyasi, Solidity smart-kontraktlar, real aktivlarni tokenizatsiya qilish (RWA).
 `Python` `Solidity` `JavaScript`
+
+<img src="assets/divider.svg" width="100%" />
+
+## Ilovalar
+
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/ApexQuiz"><img src="assets/proj-apexquiz.svg" width="100%" alt="ApexQuiz viktorina ilovasi" /></a>
+</p>
+
+**[ApexQuiz](https://github.com/oddioybek7-beep/ApexQuiz)**: Kahoot uslubidagi viktorina ilovasi (Windows, Electron). O'quvchilar QR kod orqali qo'shiladi, 129 mavzu va 6 800+ savol, 768 avatar, avtomatik reyting va g'oliblar shohsupasi.
+`Electron` `Node.js` `JavaScript`
 
 <img src="assets/divider.svg" width="100%" />
 

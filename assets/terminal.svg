@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="1200" height="270">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f17"/><stop offset=".6" stop-color="#0d1730"/><stop offset="1" stop-color="#0a2350"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1b2a44" stroke-width="1"/></pattern>
+  <radialGradient id="glow" cx=".8" cy=".3" r=".6"><stop offset="0" stop-color="#409cff" stop-opacity=".18"/><stop offset="1" stop-color="#409cff" stop-opacity="0"/></radialGradient>
+  <clipPath id="card"><rect width="1200" height="270" rx="18"/></clipPath>
+  <clipPath id="c0"><rect x="40" y="58" height="26" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;172;172;0" keyTimes="0;0.0250;0.0731;0.97;1" calcMode="linear"/></rect></clipPath>
+  <clipPath id="c2"><rect x="40" y="110" height="26" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;402;402;0" keyTimes="0;0.1231;0.2675;0.97;1" calcMode="linear"/></rect></clipPath>
+  <clipPath id="c4"><rect x="40" y="162" height="26" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;229;229;0" keyTimes="0;0.3175;0.3897;0.97;1" calcMode="linear"/></rect></clipPath>
+</defs>
+<style>
+
+  .blink{animation:bl 1s steps(1) infinite}
+  @keyframes bl{50%{opacity:0}}
+  .live{animation:lv 1.2s ease-in-out infinite alternate}
+  @keyframes lv{to{opacity:.3}}
+  .ring{transform-box:fill-box;transform-origin:center;animation:ring 1.8s ease-out infinite}
+  @keyframes ring{0%{transform:scale(.5);opacity:.9}100%{transform:scale(2.8);opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.cd,.ap,.lb,.dr{opacity:1!important;stroke-dashoffset:0!important}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1200" height="270" fill="url(#bg)"/>
+  <rect width="1200" height="270" fill="url(#grid)" opacity=".5"/>
+  <rect width="1200" height="270" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1200" height="40" fill="#070a10" opacity=".9"/>
+  <circle cx="26" cy="20" r="6" fill="#ff5f57"/><circle cx="46" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/>
+  <text x="600.0" y="25" text-anchor="middle" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="12.5" fill="#7d8590">oybek@dev: ~/loyihalar</text>
+  <line x1="0" y1="40" x2="1200" y2="40" stroke="#24324d"/>
+  <g clip-path="url(#c0)"><text x="40" y="76" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="15" fill="#2ecc71">$</text><text x="62" y="76" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="15" fill="#e6edf3">ls ~/loyihalar</text></g>
+  <text x="62" y="102" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="14.5" fill="#9fb3cf" opacity="0" xml:space="preserve">MT5-robotlari-ex5/   moliyaviy-bozorlar/   strategiyalar/   BTAmaliyMshgulotlar/   ApexQuiz/<animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.0950;0.1044;0.97;1"/></text>
+  <g clip-path="url(#c2)"><text x="40" y="128" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="15" fill="#2ecc71">$</text><text x="62" y="128" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="15" fill="#e6edf3">git -C moliyaviy-bozorlar log --oneline -1</text></g>
+  <text x="62" y="154" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="14.5" fill="#f2cc60" opacity="0" xml:space="preserve">257aedd  Moliyaviy bozorlar: forex, aksiyalar, metallar va kripto qo'llanmasi<animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.2894;0.2988;0.97;1"/></text>
+  <g clip-path="url(#c4)"><text x="40" y="180" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="15" fill="#2ecc71">$</text><text x="62" y="180" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="15" fill="#e6edf3">gh-pages status --all</text></g>
+  <text x="62" y="206" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="14.5" fill="#2ecc71" opacity="0" xml:space="preserve">✓ moliyaviy-bozorlar   built   34 sahifa · 4 bozor · jonli vaqt jadvallari<animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.4116;0.4209;0.97;1"/></text>
+  <text x="62" y="232" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="14.5" fill="#2ecc71" opacity="0" xml:space="preserve">✓ strategiyalar        built   shamlar · OB · FVG · manipulyatsiya · risk<animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.4397;0.4491;0.97;1"/></text>
+  <g opacity="0"><text x="40" y="258" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="15" fill="#2ecc71">$</text><rect class="blink" x="62" y="244" width="9" height="17" fill="#e6edf3"/><animate attributeName="opacity" dur="16s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.4678;0.4741;0.97;1"/></g>
+</g>
+<rect x=".5" y=".5" width="1199" height="269" rx="18" fill="none" stroke="#24324d"/>
+</svg>
