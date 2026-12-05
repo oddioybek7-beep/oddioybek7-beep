@@ -35,6 +35,17 @@ Parallel ravishda **blokcheyn texnologiyalari** yo'nalishida tahsil olaman: krip
 
 <img src="assets/divider.svg" width="100%" />
 
+## Ta'limiy saytlar
+
+O'zbek tilidagi bepul, interaktiv qo'llanmalar: toza HTML, CSS va JavaScript, GitHub Pages'da.
+
+| Loyiha | Tarkibi | Sayt |
+|:--|:--|:--:|
+| **[Moliyaviy bozorlar](https://github.com/oddioybek7-beep/moliyaviy-bozorlar)** | Forex, aksiyalar, metallar va energiya, kripto: 34 sahifa. Jonli bozor vaqtlari (Toshkent vaqti), yangiliklar ta'siri, saytlar ro'yxati, kalkulyatorlar, tavsiyalar | [Ochish ↗](https://oddioybek7-beep.github.io/moliyaviy-bozorlar/) |
+| **[Treyding strategiyalari](https://github.com/oddioybek7-beep/strategiyalar)** | Yapon shamlari, Order Block, FVG, bank manipulyatsiyasi, risk menejment, mashq va testlar | [Ochish ↗](https://oddioybek7-beep.github.io/strategiyalar/) |
+
+<img src="assets/divider.svg" width="100%" />
+
 ## Ixtisoslik
 
 | Yo'nalish | Tarkibi |
