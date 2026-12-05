@@ -33,6 +33,10 @@ Parallel ravishda **blokcheyn texnologiyalari** yo'nalishida tahsil olaman: krip
 </p>
 
 <p align="center">
+  <a href="https://github.com/oddioybek7-beep/MT5-robotlari-ex5"><img src="assets/win-mt5.svg" width="100%" alt="Robotlar grafik sxemalari" /></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/oddioybek7-beep/MT5-robotlari-ex5"><img src="assets/robots.svg" width="100%" alt="4 ta savdo roboti qanday ishlashi" /></a>
 </p>
 
@@ -56,7 +60,15 @@ O'zbek tilidagi bepul, interaktiv qo'llanmalar: toza HTML, CSS va JavaScript, Gi
 </p>
 
 <p align="center">
+  <a href="https://oddioybek7-beep.github.io/moliyaviy-bozorlar/"><img src="assets/win-bozorlar.svg" width="100%" alt="Moliyaviy bozorlar sayti ko'rinishi" /></a>
+</p>
+
+<p align="center">
   <a href="https://oddioybek7-beep.github.io/strategiyalar/"><img src="assets/proj-strategiya.svg" width="100%" alt="Treyding strategiyalari sayti" /></a>
+</p>
+
+<p align="center">
+  <a href="https://oddioybek7-beep.github.io/strategiyalar/"><img src="assets/win-strategiya.svg" width="100%" alt="Treyding strategiyalari sayti ko'rinishi" /></a>
 </p>
 
 | Loyiha | Tarkibi | Sayt |
@@ -94,6 +106,10 @@ O'zbek tilidagi bepul, interaktiv qo'llanmalar: toza HTML, CSS va JavaScript, Gi
   <a href="https://github.com/oddioybek7-beep/BTAmaliyMshgulotlar"><img src="assets/proj-blokcheyn.svg" width="100%" alt="Blokcheyn amaliy mashg'ulotlari" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/BTAmaliyMshgulotlar"><img src="assets/win-blokcheyn.svg" width="100%" alt="Blokcheyn skriptlari natijasi" /></a>
+</p>
+
 **[BTAmaliyMshgulotlar](https://github.com/oddioybek7-beep/BTAmaliyMshgulotlar)**: blokcheyn texnologiyalari bo'yicha 24 ta amaliy mashg'ulot. SHA-256 tahlili, mayning simulyatsiyasi, Solidity smart-kontraktlar, real aktivlarni tokenizatsiya qilish (RWA).
 `Python` `Solidity` `JavaScript`
 
@@ -105,8 +121,27 @@ O'zbek tilidagi bepul, interaktiv qo'llanmalar: toza HTML, CSS va JavaScript, Gi
   <a href="https://github.com/oddioybek7-beep/ApexQuiz"><img src="assets/proj-apexquiz.svg" width="100%" alt="ApexQuiz viktorina ilovasi" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/ApexQuiz"><img src="assets/win-apexquiz.svg" width="100%" alt="ApexQuiz ilova oynasi" /></a>
+</p>
+
 **[ApexQuiz](https://github.com/oddioybek7-beep/ApexQuiz)**: Kahoot uslubidagi viktorina ilovasi (Windows, Electron). O'quvchilar QR kod orqali qo'shiladi, 129 mavzu va 6 800+ savol, 768 avatar, avtomatik reyting va g'oliblar shohsupasi.
 `Electron` `Node.js` `JavaScript`
+
+<img src="assets/divider.svg" width="100%" />
+
+## O'yinlar
+
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/Labirint"><img src="assets/proj-labirint.svg" width="100%" alt="Labirint o'yini" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/Labirint"><img src="assets/win-labirint.svg" width="100%" alt="Labirint o'yinidan kadrlar" /></a>
+</p>
+
+**[Labirint](https://github.com/oddioybek7-beep/Labirint)**: birinchi shaxs ko'rinishidagi 3D qo'rqinchli o'yin. 500 ta xarita bor va har biri oldingisidan qo'rqinchliroq: qopqonlar, arvohlar, fonar soyalari, hajmli yorug'lik. Teksturalar va ovozlar kod bilan yaratilgan. Android versiyasi Godot 4 da, APK [Releases](https://github.com/oddioybek7-beep/Labirint/releases) bo'limida.
+`Python` `Ursina` `Panda3D` `GLSL` `Godot 4`
 
 <img src="assets/divider.svg" width="100%" />
 

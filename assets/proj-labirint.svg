@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f17"/><stop offset=".6" stop-color="#0d1730"/><stop offset="1" stop-color="#0a2350"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1b2a44" stroke-width="1"/></pattern>
+  <radialGradient id="glow" cx=".8" cy=".3" r=".6"><stop offset="0" stop-color="#409cff" stop-opacity=".18"/><stop offset="1" stop-color="#409cff" stop-opacity="0"/></radialGradient>
+  <clipPath id="card"><rect width="1200" height="360" rx="18"/></clipPath>
+  
+</defs>
+<style>
+
+  .ap{opacity:0;animation:ap 14s ease-out infinite}
+  @keyframes ap{0%{opacity:0;transform:translateY(8px)}5%{opacity:1;transform:none}90%{opacity:1}97%,100%{opacity:0}}
+  .pth{stroke-dasharray:2568;stroke-dashoffset:2568;animation:pth 14s linear infinite} @keyframes pth{0%{stroke-dashoffset:2568}71.4%{stroke-dashoffset:0}92%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}
+  .ey0{opacity:0;animation:ey 3.6s 2.4s infinite}
+  .ey1{opacity:0;animation:ey 3.8s 4.6s infinite}
+  .ey2{opacity:0;animation:ey 5.0s 4.7s infinite}
+  .ey3{opacity:0;animation:ey 3.5s 5.9s infinite}
+  .ey4{opacity:0;animation:ey 4.4s 0.7s infinite}
+  .ey5{opacity:0;animation:ey 4.0s 3.8s infinite}
+  .ey6{opacity:0;animation:ey 3.7s 0.5s infinite}
+  @keyframes ey{0%,55%{opacity:0}62%,80%{opacity:1}84%{opacity:0}88%{opacity:1}94%,100%{opacity:0}}
+  .ok2{animation:ok2 14s infinite} @keyframes ok2{0%,71.43%{opacity:0}73.21%,90.00%{opacity:1}91.79%,100%{opacity:0}}
+  .live{animation:lv 1.2s ease-in-out infinite alternate}
+  @keyframes lv{to{opacity:.3}}
+  .ring{transform-box:fill-box;transform-origin:center;animation:ring 1.8s ease-out infinite}
+  @keyframes ring{0%{transform:scale(.5);opacity:.9}100%{transform:scale(2.8);opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.cd,.ap,.lb,.dr{opacity:1!important;stroke-dashoffset:0!important}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)" opacity=".5"/>
+  <rect width="1200" height="360" fill="url(#glow)"/>
+  <g>
+    <rect x="44" y="36" width="92" height="26" rx="13" fill="#0f2a1f" stroke="#1f6f4a"/>
+    <circle cx="60" cy="49" r="4" fill="#2ecc71" class="live"/>
+    <text x="72" y="54" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="12" letter-spacing="3" fill="#2ecc71">LIVE</text>
+    <text x="152" y="54" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="12" letter-spacing="3" fill="#e5484d">PYTHON · URSINA 3D · GODOT</text>
+    <text x="44" y="112" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="42" font-weight="800" fill="#e6edf3">Labirint</text>
+    <text x="44" y="144" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#a9c7f5">Birinchi shaxs horror o'yin · 500 ta xarita · arvohlar</text>
+  </g>
+  <g class="ap" style="animation-delay:0.25s">
+    <rect x="44" y="172" width="248" height="62" rx="12" fill="#0a0e15" stroke="#24324d"/>
+    <rect x="44" y="184" width="3" height="38" rx="1.5" fill="#e5484d"/>
+    <rect x="58" y="185" width="36" height="36" rx="10" fill="#e5484d" fill-opacity=".16" stroke="#e5484d" stroke-opacity=".5"/>
+    <text x="76" y="208" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="800" fill="#e5484d">3D</text>
+    <text x="104" y="201" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Ursina · Panda3D</text>
+    <text x="104" y="219" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10.5" fill="#7d8590">o'z shaderlari · soyalar</text>
+  </g>
+  <g class="ap" style="animation-delay:0.55s">
+    <rect x="306" y="172" width="248" height="62" rx="12" fill="#0a0e15" stroke="#24324d"/>
+    <rect x="306" y="184" width="3" height="38" rx="1.5" fill="#2ecc71"/>
+    <rect x="320" y="185" width="36" height="36" rx="10" fill="#2ecc71" fill-opacity=".16" stroke="#2ecc71" stroke-opacity=".5"/>
+    <text x="338" y="208" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="800" fill="#2ecc71">▶</text>
+    <text x="366" y="201" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Android</text>
+    <text x="366" y="219" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10.5" fill="#7d8590">Godot 4 · APK</text>
+  </g>
+  <g class="ap" style="animation-delay:0.85s">
+    <rect x="44" y="246" width="248" height="62" rx="12" fill="#0a0e15" stroke="#24324d"/>
+    <rect x="44" y="258" width="3" height="38" rx="1.5" fill="#f59e0b"/>
+    <rect x="58" y="259" width="36" height="36" rx="10" fill="#f59e0b" fill-opacity=".16" stroke="#f59e0b" stroke-opacity=".5"/>
+    <text x="76" y="282" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="800" fill="#f59e0b">500</text>
+    <text x="104" y="275" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Xaritalar</text>
+    <text x="104" y="293" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10.5" fill="#7d8590">har biri qo'rqinchliroq</text>
+  </g>
+  <g class="ap" style="animation-delay:1.15s">
+    <rect x="306" y="246" width="248" height="62" rx="12" fill="#0a0e15" stroke="#24324d"/>
+    <rect x="306" y="258" width="3" height="38" rx="1.5" fill="#a855f7"/>
+    <rect x="320" y="259" width="36" height="36" rx="10" fill="#a855f7" fill-opacity=".16" stroke="#a855f7" stroke-opacity=".5"/>
+    <text x="338" y="282" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="800" fill="#a855f7">☠</text>
+    <text x="366" y="275" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Arvohlar</text>
+    <text x="366" y="293" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10.5" fill="#7d8590">qopqon · shkaf · tishlash</text>
+  </g>
+  <text x="44" y="338" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="12.5" fill="#7d8590">↗ github.com/oddioybek7-beep/Labirint</text>
+  <rect x="600" y="32" width="560" height="296" rx="14" fill="#07090d" stroke="#24324d"/>
+  <text x="622" y="62" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11.5" letter-spacing="2.5" fill="#e5484d">PROTSEDURAL LABIRINT · XARITA 4/500</text>
+  <defs><radialGradient id="torch"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset=".45" stop-color="#ffb347" stop-opacity=".16"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient></defs>
+  <path d="M650 82v20 M630 82v20 M630 82h20 M650 102h20 M650 82h20 M670 82h20 M690 102h20 M690 82h20 M710 102h20 M710 82h20 M750 82v20 M730 82h20 M750 82h20 M770 102h20 M770 82h20 M790 102h20 M790 82h20 M810 102h20 M810 82h20 M830 102h20 M830 82h20 M850 102h20 M850 82h20 M870 102h20 M870 82h20 M910 82v20 M890 82h20 M910 82h20 M930 102h20 M930 82h20 M950 102h20 M950 82h20 M970 102h20 M970 82h20 M990 102h20 M990 82h20 M1010 102h20 M1010 82h20 M1050 82v20 M1030 82h20 M1050 102h20 M1050 82h20 M1090 82v20 M1070 82h20 M1090 82h20 M1130 82v20 M1110 82h20 M650 102v20 M630 102v20 M690 102v20 M670 122h20 M730 102v20 M750 102v20 M770 122h20 M790 122h20 M830 102v20 M830 122h20 M850 122h20 M870 122h20 M930 102v20 M910 122h20 M950 122h20 M990 102v20 M1030 102v20 M1030 122h20 M1070 102v20 M1070 122h20 M1110 102v20 M1090 122h20 M1130 102v20 M650 122v20 M630 122v20 M650 142h20 M690 122v20 M710 122v20 M710 142h20 M750 122v20 M730 142h20 M770 122v20 M750 142h20 M810 122v20 M830 142h20 M850 142h20 M890 122v20 M910 122v20 M950 122v20 M930 142h20 M970 122v20 M970 142h20 M1010 122v20 M990 142h20 M1030 122v20 M1030 142h20 M1070 122v20 M1090 142h20 M1130 122v20 M630 162h20 M630 142v20 M650 162h20 M690 142v20 M670 162h20 M690 162h20 M710 162h20 M730 162h20 M750 162h20 M790 142v20 M770 162h20 M810 142v20 M830 142v20 M830 162h20 M870 142v20 M890 142v20 M910 142v20 M890 162h20 M930 142v20 M950 162h20 M1010 142v20 M990 162h20 M1010 162h20 M1050 142v20 M1050 162h20 M1090 142v20 M1070 162h20 M1130 142v20 M1110 162h20 M630 182h20 M630 162v20 M650 182h20 M670 182h20 M710 182h20 M730 182h20 M790 162v20 M770 182h20 M810 162v20 M810 182h20 M850 162v20 M870 162v20 M870 182h20 M910 162v20 M910 182h20 M950 162v20 M930 182h20 M990 162v20 M970 182h20 M1010 182h20 M1050 162v20 M1030 182h20 M1090 162v20 M1090 182h20 M1130 162v20 M650 202h20 M690 182v20 M710 182v20 M730 202h20 M770 182v20 M750 202h20 M810 182v20 M790 202h20 M810 202h20 M830 202h20 M850 202h20 M890 182v20 M870 202h20 M910 202h20 M930 202h20 M950 202h20 M990 182v20 M970 202h20 M1010 182v20 M1030 202h20 M1070 182v20 M1050 202h20 M1070 202h20 M1110 182v20 M630 222h20 M630 202v20 M670 202v20 M710 202v20 M690 222h20 M710 222h20 M750 202v20 M730 222h20 M790 202v20 M770 222h20 M830 202v20 M850 222h20 M890 202v20 M910 202v20 M930 222h20 M950 222h20 M970 222h20 M1010 202v20 M990 222h20 M1030 202v20 M1030 222h20 M1090 202v20 M1090 222h20 M1130 202v20 M1110 222h20 M630 222v20 M670 222v20 M690 222v20 M670 242h20 M710 242h20 M730 242h20 M770 222v20 M750 242h20 M810 222v20 M790 242h20 M830 222v20 M850 222v20 M890 222v20 M870 242h20 M910 222v20 M890 242h20 M910 242h20 M950 222v20 M1010 222v20 M990 242h20 M1010 242h20 M1050 222v20 M1070 222v20 M1050 242h20 M1090 242h20 M1130 222v20 M650 242v20 M630 242v20 M670 242v20 M650 262h20 M710 242v20 M690 262h20 M710 262h20 M750 262h20 M790 242v20 M790 262h20 M810 262h20 M850 242v20 M830 262h20 M850 262h20 M870 262h20 M890 262h20 M930 242v20 M950 242v20 M970 242v20 M950 262h20 M1030 242v20 M1010 262h20 M1030 262h20 M1070 242v20 M1090 242v20 M1130 242v20 M1110 262h20 M630 262v20 M670 262v20 M690 262v20 M730 262v20 M730 282h20 M770 262v20 M750 282h20 M770 282h20 M790 282h20 M810 282h20 M850 262v20 M890 262v20 M870 282h20 M930 262v20 M910 282h20 M930 282h20 M970 262v20 M990 262v20 M990 282h20 M1030 262v20 M1070 262v20 M1050 282h20 M1090 262v20 M1070 282h20 M1090 282h20 M1130 262v20 M650 282v20 M630 302h20 M630 282v20 M650 302h20 M670 302h20 M710 282v20 M690 302h20 M710 302h20 M730 302h20 M750 302h20 M770 302h20 M790 302h20 M810 302h20 M850 282v20 M830 302h20 M850 302h20 M870 302h20 M890 302h20 M910 302h20 M930 302h20 M970 282v20 M950 302h20 M970 302h20 M1010 282v20 M990 302h20 M1010 302h20 M1030 302h20 M1050 302h20 M1070 302h20 M1090 302h20 M1130 282v20 M1110 302h20" stroke="#3a4766" stroke-width="2" stroke-linecap="square" fill="none"/>
+  <path class="pth" d="M616 192 L640 192 L640 212 L660 212 L660 232 L640 232 L640 252 L640 272 L660 272 L660 292 L680 292 L700 292 L700 272 L720 272 L720 292 L740 292 L760 292 L780 292 L800 292 L820 292 L840 292 L840 272 L820 272 L800 272 L780 272 L780 252 L780 232 L800 232 L800 212 L820 212 L820 232 L820 252 L840 252 L840 232 L840 212 L860 212 L880 212 L880 232 L860 232 L860 252 L880 252 L900 252 L920 252 L920 272 L900 272 L900 292 L920 292 L940 292 L960 292 L960 272 L940 272 L940 252 L940 232 L920 232 L920 212 L940 212 L960 212 L980 212 L1000 212 L1000 192 L1000 172 L1020 172 L1040 172 L1040 152 L1020 152 L1020 132 L1020 112 L1000 112 L1000 132 L980 132 L980 112 L960 112 L940 112 L940 132 L920 132 L920 152 L920 172 L940 172 L940 152 L960 152 L980 152 L980 172 L960 172 L960 192 L940 192 L920 192 L900 192 L900 172 L880 172 L880 152 L880 132 L860 132 L840 132 L820 132 L820 112 L800 112 L780 112 L760 112 L760 92 L780 92 L800 92 L820 92 L840 92 L860 92 L880 92 L900 92 L900 112 L920 112 L920 92 L940 92 L960 92 L980 92 L1000 92 L1020 92 L1040 92 L1040 112 L1060 112 L1060 132 L1060 152 L1080 152 L1080 132 L1100 132 L1120 132 L1120 152 L1100 152 L1100 172 L1120 172 L1120 192 L1144 192" stroke="#ffb347" stroke-opacity=".75" stroke-width="2.5" stroke-dasharray="4 5" fill="none"/>
+  <g><circle r="46" fill="url(#torch)"/><circle r="4.5" fill="#fff4d6"/><animateMotion dur="14s" repeatCount="indefinite" path="M616 192 L640 192 L640 212 L660 212 L660 232 L640 232 L640 252 L640 272 L660 272 L660 292 L680 292 L700 292 L700 272 L720 272 L720 292 L740 292 L760 292 L780 292 L800 292 L820 292 L840 292 L840 272 L820 272 L800 272 L780 272 L780 252 L780 232 L800 232 L800 212 L820 212 L820 232 L820 252 L840 252 L840 232 L840 212 L860 212 L880 212 L880 232 L860 232 L860 252 L880 252 L900 252 L920 252 L920 272 L900 272 L900 292 L920 292 L940 292 L960 292 L960 272 L940 272 L940 252 L940 232 L920 232 L920 212 L940 212 L960 212 L980 212 L1000 212 L1000 192 L1000 172 L1020 172 L1040 172 L1040 152 L1020 152 L1020 132 L1020 112 L1000 112 L1000 132 L980 132 L980 112 L960 112 L940 112 L940 132 L920 132 L920 152 L920 172 L940 172 L940 152 L960 152 L980 152 L980 172 L960 172 L960 192 L940 192 L920 192 L900 192 L900 172 L880 172 L880 152 L880 132 L860 132 L840 132 L820 132 L820 112 L800 112 L780 112 L760 112 L760 92 L780 92 L800 92 L820 92 L840 92 L860 92 L880 92 L900 92 L900 112 L920 112 L920 92 L940 92 L960 92 L980 92 L1000 92 L1020 92 L1040 92 L1040 112 L1060 112 L1060 132 L1060 152 L1080 152 L1080 132 L1100 132 L1120 132 L1120 152 L1100 152 L1100 172 L1120 172 L1120 192 L1144 192" keyPoints="0;1;1" keyTimes="0;0.714;1" calcMode="linear"/></g>
+  <g class="ey0"><circle cx="997.0" cy="232.0" r="1.8" fill="#ff3b3b"/><circle cx="1003.0" cy="232.0" r="1.8" fill="#ff3b3b"/></g>
+  <g class="ey1"><circle cx="1077.0" cy="272.0" r="1.8" fill="#ff3b3b"/><circle cx="1083.0" cy="272.0" r="1.8" fill="#ff3b3b"/></g>
+  <g class="ey2"><circle cx="717.0" cy="252.0" r="1.8" fill="#ff3b3b"/><circle cx="723.0" cy="252.0" r="1.8" fill="#ff3b3b"/></g>
+  <g class="ey3"><circle cx="897.0" cy="232.0" r="1.8" fill="#ff3b3b"/><circle cx="903.0" cy="232.0" r="1.8" fill="#ff3b3b"/></g>
+  <g class="ey4"><circle cx="797.0" cy="252.0" r="1.8" fill="#ff3b3b"/><circle cx="803.0" cy="252.0" r="1.8" fill="#ff3b3b"/></g>
+  <g class="ey5"><circle cx="837.0" cy="152.0" r="1.8" fill="#ff3b3b"/><circle cx="843.0" cy="152.0" r="1.8" fill="#ff3b3b"/></g>
+  <g class="ey6"><circle cx="1057.0" cy="92.0" r="1.8" fill="#ff3b3b"/><circle cx="1063.0" cy="92.0" r="1.8" fill="#ff3b3b"/></g>
+  <text x="622.0" y="178" text-anchor="start" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#7d8590">kirish</text>
+  <text x="1136.0" y="178" text-anchor="end" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#2ecc71">chiqish</text>
+  <text class="ok2" x="1138" y="62" text-anchor="end" font-family="Consolas,'SF Mono',Menlo,monospace" font-size="11.5" fill="#2ecc71" opacity="0">✓ chiqish topildi</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="359" rx="18" fill="none" stroke="#24324d"/>
+</svg>
