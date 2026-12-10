@@ -9,12 +9,13 @@
 </p>
 
 <p align="center">
+  <a href="#a31"><b>🅰️ A31</b></a> &nbsp;·&nbsp;
   <a href="#savdo-tizimlari"><b>🤖 Robotlar</b></a> &nbsp;·&nbsp;
   <a href="#talimiy-saytlar"><b>🌐 Saytlar</b></a> &nbsp;·&nbsp;
   <a href="#blokcheyn"><b>⛓️ Blokcheyn</b></a> &nbsp;·&nbsp;
   <a href="#ilovalar"><b>🎯 ApexQuiz</b></a> &nbsp;·&nbsp;
   <a href="#oyinlar"><b>🕯️ Labirint</b></a>
-  <br/><sub>4 ta savdo roboti · 34 sahifalik qo'llanma · 24 ta amaliy mashg'ulot · 6 800+ savol · 500 ta xarita</sub>
+  <br/><sub>A31: 4 strategiya bitta robotda · 4 ta savdo roboti · 34 sahifalik qo'llanma · 24 ta amaliy mashg'ulot · 6 800+ savol · 500 ta xarita</sub>
 </p>
 
 <img src="assets/divider.svg" width="100%" />
@@ -32,6 +33,30 @@ Parallel ravishda **blokcheyn texnologiyalari** yo'nalishida tahsil olaman: krip
 <p align="center">
   <a href="https://github.com/oddioybek7-beep?tab=repositories"><img src="assets/terminal.svg" width="100%" alt="Loyihalar va deploy holati" /></a>
 </p>
+
+<img src="assets/divider.svg" width="100%" />
+
+## A31
+
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/A31"><img src="assets/proj-a31.svg" width="100%" alt="A31: MetaTrader 5 robot" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/a31-miniapp.png" width="100%" alt="A31 Yordamchi mini ilovasi: tun, sozlamalar, kunduz va balans ekranlari" />
+</p>
+
+**A31** — MetaTrader 5 uchun bitta robot (EA). Unda 4 ta strategiya (BB %B, RPB, Matematik 2.6, Über Para Makinesi) va boshqaruvchi **Yordamchi** rejimi bor. Robot Telegram bot va animatsiyali **mini ilova** orqali telefondan boshqariladi.
+
+| Qism | Imkoniyatlari |
+|:--|:--|
+| **MT5 paneli** | CCanvas dashboard: KPI kartalari, jonli equity, strategiya kartalari, risk sozlamalari |
+| **Yordamchi** | PROP himoya, blok SL, kunlik stop; hisob almashishini sezadi va o'zini o'zi tiklaydi |
+| **Mini ilova** | 7 bo'lim, 🌙 tun / ☀️ kunduz / 🌗 avto, 🇺🇿 🇷🇺 🇬🇧 3 til, ovoz va tebranish, maxfiy rejim |
+| **Bot** | Robotlarni yoqish/o'chirish, savdo xabarlari, skrinshotlar, Cloudflare tunnel |
+
+**→ [A31](https://github.com/oddioybek7-beep/A31)** (yopiq repo).
+`MQL5` `Python` `Telegram Mini App` `HTML/CSS/JS`
 
 <img src="assets/divider.svg" width="100%" />
 
