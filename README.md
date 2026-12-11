@@ -10,12 +10,13 @@
 
 <p align="center">
   <a href="#a31"><b>🅰️ A31</b></a> &nbsp;·&nbsp;
+  <a href="#a32"><b>📈 A32</b></a> &nbsp;·&nbsp;
   <a href="#savdo-tizimlari"><b>🤖 Robotlar</b></a> &nbsp;·&nbsp;
   <a href="#talimiy-saytlar"><b>🌐 Saytlar</b></a> &nbsp;·&nbsp;
   <a href="#blokcheyn"><b>⛓️ Blokcheyn</b></a> &nbsp;·&nbsp;
   <a href="#ilovalar"><b>🎯 ApexQuiz</b></a> &nbsp;·&nbsp;
   <a href="#oyinlar"><b>🕯️ Labirint</b></a>
-  <br/><sub>A31: 4 strategiya bitta robotda · 4 ta savdo roboti · 34 sahifalik qo'llanma · 24 ta amaliy mashg'ulot · 6 800+ savol · 500 ta xarita</sub>
+  <br/><sub>A31: 4 strategiya bitta robotda · A32: 200 ta indikator · 4 ta savdo roboti · 34 sahifalik qo'llanma · 24 ta amaliy mashg'ulot · 6 800+ savol · 500 ta xarita</sub>
 </p>
 
 <img src="assets/divider.svg" width="100%" />
@@ -57,6 +58,30 @@ Parallel ravishda **blokcheyn texnologiyalari** yo'nalishida tahsil olaman: krip
 
 **→ [A31](https://github.com/oddioybek7-beep/A31)** (yopiq repo).
 `MQL5` `Python` `Telegram Mini App` `HTML/CSS/JS`
+
+<img src="assets/divider.svg" width="100%" />
+
+## A32
+
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/A32"><img src="assets/proj-a32.svg" width="100%" alt="A32: MetaTrader 5 uchun TradingView uslubidagi panel va 200 ta indikator" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/A32"><img src="assets/win-a32.svg" width="100%" alt="A32 MetaTrader 5 da: grafik, indikatorlar oynasi, chizish asboblari" /></a>
+</p>
+
+**A32** — MetaTrader 5 grafigini TradingView ko'rinishiga keltiradigan EA. Savdo qilmaydi: faqat chizish va tahlil uchun. Hamma narsa CCanvas'da chiziladi, indikator oynalari ustida ham.
+
+| Qism | Imkoniyatlari |
+|:--|:--|
+| **Chap panel** | Trend chiziqlari, Fibonacci, shakllar, matn, narx belgilari, BUY/SELL strelkalari; suzuvchi asboblar paneli, magnit, qulf |
+| **Yuqori panel** | Belgi va narx, taymfreymlar, grafik turi, to'r, hajm, skrinshot (Rasmlar papkasiga), server vaqti |
+| **200 ta indikator** | Qidiruv, 9 toifa: o'rtachalar, kanallar va pivotlar, trend, ossilyatorlar, hajm, volatillik, sham naqshlari |
+| **Sozlamalar** | Har bir indikatorning parametrlari va darajalari; grafikdagi yorliqlarda jonli qiymatlar, ⚙ va × tugmalari |
+
+**→ [A32](https://github.com/oddioybek7-beep/A32)** (yopiq repo).
+`MQL5` `CCanvas` `TradingView Pine formulalari`
 
 <img src="assets/divider.svg" width="100%" />
 
