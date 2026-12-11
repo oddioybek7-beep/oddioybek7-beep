@@ -44,6 +44,10 @@ Parallel ravishda **blokcheyn texnologiyalari** yo'nalishida tahsil olaman: krip
 </p>
 
 <p align="center">
+  <a href="https://github.com/oddioybek7-beep/A31"><img src="assets/win-a31.svg" width="100%" alt="A31 dashboardi MetaTrader 5 grafigida jonli ishlayapti: KPI kartalari, RPB robot, equity, bitimlar" /></a>
+</p>
+
+<p align="center">
   <img src="assets/a31-miniapp.png" width="100%" alt="A31 Yordamchi mini ilovasi: tun, sozlamalar, kunduz va balans ekranlari" />
 </p>
 
