@@ -14,9 +14,10 @@
   <a href="#savdo-tizimlari"><b>🤖 Robotlar</b></a> &nbsp;·&nbsp;
   <a href="#talimiy-saytlar"><b>🌐 Saytlar</b></a> &nbsp;·&nbsp;
   <a href="#blokcheyn"><b>⛓️ Blokcheyn</b></a> &nbsp;·&nbsp;
+  <a href="#ulushmulk"><b>🏙️ UlushMulk</b></a> &nbsp;·&nbsp;
   <a href="#ilovalar"><b>🎯 ApexQuiz</b></a> &nbsp;·&nbsp;
   <a href="#oyinlar"><b>🕯️ Labirint</b></a>
-  <br/><sub>A31: 4 strategiya bitta robotda · A32: 200 ta indikator · 4 ta savdo roboti · 34 sahifalik qo'llanma · 24 ta amaliy mashg'ulot · 6 800+ savol · 500 ta xarita</sub>
+  <br/><sub>A31: 4 strategiya bitta robotda · A32: 200 ta indikator · 4 ta savdo roboti · 34 sahifalik qo'llanma · 24 ta amaliy mashg'ulot · RWA tokenlashtirish · 6 800+ savol · 500 ta xarita</sub>
 </p>
 
 <img src="assets/divider.svg" width="100%" />
@@ -175,6 +176,29 @@ O'zbek tilidagi bepul, interaktiv qo'llanmalar: toza HTML, CSS va JavaScript, Gi
 
 **[BTAmaliyMshgulotlar](https://github.com/oddioybek7-beep/BTAmaliyMshgulotlar)**: blokcheyn texnologiyalari bo'yicha 24 ta amaliy mashg'ulot. SHA-256 tahlili, mayning simulyatsiyasi, Solidity smart-kontraktlar, real aktivlarni tokenizatsiya qilish (RWA).
 `Python` `Solidity` `JavaScript`
+
+<img src="assets/divider.svg" width="100%" />
+
+## UlushMulk
+
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/UlushMulk-RWA"><img src="assets/proj-rwa.svg" width="100%" alt="UlushMulk: ko'chmas mulkni ulushli tokenlashtirish (RWA)" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/oddioybek7-beep/UlushMulk-RWA"><img src="assets/win-rwa.svg" width="100%" alt="UlushMulk veb-interfeysi: bozor, ulushlar grafigi, Sepolia arxividan hamyon tarixi, admin panel" /></a>
+</p>
+
+**[UlushMulk](https://github.com/oddioybek7-beep/UlushMulk-RWA)** — ko'chmas mulkni ulushli tokenlashtirish (RWA). Bino ERC-1155 tokenlariga bo'linadi: 1 token mulkning 1/N ulushi. Ulushni faqat KYC dan o'tgan hamyon oladi, ijara daromadi egalar o'rtasida ulushga mutanosib taqsimlanadi, hujjatlar IPFS pasportga bog'lanadi.
+
+| Qism | Imkoniyatlari |
+|:--|:--|
+| **Smart-kontraktlar** | Hayotiy sikl (taklif → huquqiy tekshiruv → tokenlashtirish → sotuv), KYC reestri, dividend, regulyator; 35 ta test, 100% qator qamrovi |
+| **Admin paneli** | Rollar bo'yicha barcha amallar: Admin, Emitent, Huquqshunos, Regulyator, investorlar; egalar jadvali va hodisalar jurnali |
+| **Xaridorlar bozori** | MetaMask + Sepolia orqali ulush sotib olish, portfel va narx grafigi; Cloudflare tunnel orqali ommaviy havola |
+| **Hamyon tarixi** | Sepolia arxividan istalgan hamyonning to'liq ulushlar tarixi, joriy balans bilan tekshiruv |
+
+`Solidity` `Hardhat` `OpenZeppelin` `ethers.js` `Node.js`
 
 <img src="assets/divider.svg" width="100%" />
 
