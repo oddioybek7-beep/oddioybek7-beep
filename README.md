@@ -15,6 +15,10 @@ MetaTrader 5 uchun savdo robotlari yozaman, asosiy bozorim **XAUUSD**. Blokcheyn
 Har bir rasmda loyihaning ichki ko'rinishi almashib turadi. Rasmni bossangiz, loyiha ochiladi.
 
 <p align="center">
+  <a href="https://oddioybek7-beep.github.io/navbat-bot/"><img src="assets/loyiha-navbat.svg" width="100%" alt="Navbat: mijozni navbatga yozadigan bot prototipi. Salon, klinika, avtoservis" /></a>
+</p>
+
+<p align="center">
   <a href="#yopiq-loyihalar"><img src="assets/loyiha-a31.svg" width="100%" alt="A31: MetaTrader 5 uchun robot. 4 ta strategiya, himoya rejimi, Telegram orqali boshqaruv. (yopiq repo)" /></a>
 </p>
 
